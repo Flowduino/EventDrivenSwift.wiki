@@ -1,1 +1,1 @@
-Read Next: [The Terminology of `EventDrivenSwift`](https://github.com/Flowduino/EventDrivenSwift/wiki/Terminology)
+If you like `EventDrivenSwift` (and any of our other work at [Flowduino](https://flowduino.com)) please considering [Sponsoring our Projects](https://github.com/sponsors/Flowduino)
